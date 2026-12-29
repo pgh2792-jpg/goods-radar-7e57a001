@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 env:
   SHARED: pgh2792-jpg/goods-radar
-  SHARED_ID: '1' # 이름이 남에게 넘어가도 다른 저장소의 코드를 받지 않게 번호로 확인한다.
+  SHARED_ID: '1516249803' # 이름이 남에게 넘어가도 다른 저장소의 코드를 받지 않게 번호로 확인한다.
 jobs:
   collect:
     runs-on: ubuntu-latest
